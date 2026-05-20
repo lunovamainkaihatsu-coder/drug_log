@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "category": "薬",
+    "name": "アリピプラゾール　3",
+    "timing": "夕食後",
+    "amount": "1錠",
+    "effect": "",
+    "custom_fields": {}
+  },
+  {
+    "id": 2,
+    "category": "薬",
+    "name": "セルトラリン",
+    "timing": "夕食後",
+    "amount": "1錠",
+    "effect": "体調管理",
+    "custom_fields": {}
+  },
+  {
+    "id": 3,
+    "category": "サプリ",
+    "name": "シトルリン×アルギニン",
+    "timing": "朝",
+    "amount": "12錠",
+    "effect": "筋トレ",
+    "custom_fields": {}
+  },
+  {
+    "id": 4,
+    "category": "サプリ",
+    "name": "オメガ３",
+    "timing": "朝と夜に１錠ずつ",
+    "amount": "2錠",
+    "effect": "健康",
+    "custom_fields": {}
+  },
+  {
+    "id": 5,
+    "category": "サプリ",
+    "name": "アシュワガンダ",
+    "timing": "朝",
+    "amount": "1錠",
+    "effect": "健康",
+    "custom_fields": {}
+  },
+  {
+    "id": 6,
+    "category": "サプリ",
+    "name": "亜鉛",
+    "timing": "朝",
+    "amount": "1錠",
+    "effect": "健康",
+    "custom_fields": {}
+  },
+  {
+    "id": 7,
+    "category": "サプリ",
+    "name": "クレアチン",
+    "timing": "夜",
+    "amount": "スプーン1杯",
+    "effect": "筋トレ",
+    "custom_fields": {}
+  },
+  {
+    "id": 8,
+    "category": "サプリ",
+    "name": "プロテイン",
+    "timing": "筋トレ後",
+    "amount": "1杯",
+    "effect": "筋トレ",
+    "custom_fields": {
+      "注意点": "半額なので期限に注意",
+      "購入場所": "ウェルシア"
+    }
+  }
+]
